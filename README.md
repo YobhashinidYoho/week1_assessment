@@ -1,3 +1,4 @@
+
 # week1-assessment HR analysis of employee and department data(main version)
 
 ## setup
@@ -14,3 +15,5 @@
 3. Finance has the highest average salary (90000) and Sales has the lowest (41000).
 4. 5 of 8 employees earn more than 50000, and 4 of 8 work in Chennai.
 5. Marketing has a budget of 350000 but no employees.
+# week1_assessment
+

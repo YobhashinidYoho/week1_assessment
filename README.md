@@ -1,4 +1,4 @@
-# week1-assessment HR analysis of employee and department data(feature branch)
+# week1-assessment HR analysis of employee and department data(main version)
 
 ## setup
 1. Clone the repo: 'git clone https://github.com/YobhashiniYoho/week1-assessment.git'
